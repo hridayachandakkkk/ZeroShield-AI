@@ -1,0 +1,16 @@
+{
+  "apiUrl": "https://localhost:3000/api",
+  "collectionIntervalSeconds": 30,
+  "heartbeatIntervalSeconds": 30,
+  "protectedDirectories": [],
+  "enableLoginEvents": true,
+  "enableDefenderEvents": true,
+  "enableMitreCollection": true,
+  "mitrePollIntervalSeconds": 300,
+  "requestTimeoutSeconds": 10,
+  "maxProcesses": 500,
+  "maxNetworkConnections": 200,
+  "maxBufferedEvents": 5000,
+  "fileModificationBurstThreshold": 20,
+  "fileModificationBurstWindowSeconds": 60
+}

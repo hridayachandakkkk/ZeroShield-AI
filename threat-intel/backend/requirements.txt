@@ -1,0 +1,6 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+requests>=2.31,<3
+feedparser>=6.0,<7
+APScheduler>=3.10,<4
+python-dotenv>=1.0,<2

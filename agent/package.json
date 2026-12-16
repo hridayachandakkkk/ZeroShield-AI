@@ -1,0 +1,14 @@
+{
+  "name": "zeroshield-windows-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explicitly installed Windows endpoint health and security-status agent",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js run",
+    "enroll": "node index.js enroll"
+  },
+  "engines": {
+    "node": ">=18.15.0"
+  }
+}

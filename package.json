@@ -1,0 +1,28 @@
+{
+  "name": "zeroshield-ai",
+  "version": "1.0.0",
+  "main": "data-layer.js",
+  "scripts": {
+    "start": "node data-layer.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "hridayachandakkkk (https://github.com/hridayachandakkkk)",
+  "license": "ISC",
+  "description": "AI-powered cybersecurity platform for threat detection, endpoint monitoring, and security analysis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hridayachandakkkk/ZeroShield-AI.git"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.4.1",
+    "nodemailer": "^10.6.7",
+    "rss-parser": "^3.13.0",
+    "socket.io": "^4.8.3"
+  }
+}
